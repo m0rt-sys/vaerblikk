@@ -1,0 +1,1 @@
+Værblikk · Basert på data fra MET Norway via https://frost.met.no/ · https://creativecommons.org/licenses/by/3.0/no/ · Bearbeidede vinterutdrag. Temperaturmiddel er midtpunkter. snow_c og snow_max_c er snødybde i cm. Dato følger referansedatoen. Sluttdato er eksklusiv. Tomme felt betyr manglende data.

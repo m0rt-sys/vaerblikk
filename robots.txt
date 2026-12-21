@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m0rt-sys.github.io/vaerblikk/sitemap.xml
